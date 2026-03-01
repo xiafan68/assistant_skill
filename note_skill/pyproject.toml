@@ -1,0 +1,9 @@
+[project]
+name = "llm-zettelkasten-freshness"
+version = "0.1.0"
+description = "Skill: PARA notes maintenance with LLM-assisted classification and index generation"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["langchain-openai>=0.2", "langchain-core>=0.2"]
