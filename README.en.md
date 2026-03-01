@@ -1,6 +1,6 @@
 # Note Skill
 
-Language: English | [中文](file:///d:/codes/note_skill/README.md)
+Language: English | [中文](README.md)
 
 A note maintenance skill built on Obsidian, following the PARA structure (Projects/Areas/Resources/Archives + 0-Inbox). It provides:
 - Intelligent inbox classification (LLM-supported, optional)

@@ -1,6 +1,6 @@
 # Note Skill
 
-语言: 中文 | [English](file:///d:/codes/note_skill/README.en.md)
+语言: 中文 | [English](README.en.md)
 
 一个基于 Obsidian 的笔记维护技能，遵循 PARA 结构（Projects/Areas/Resources/Archives + 0-Inbox），提供：
 - 收件箱智能分类（支持 LLM，可选）
